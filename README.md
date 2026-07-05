@@ -36,9 +36,18 @@ src/
   HttpPipeline/
 tests/
   HttpPipeline.Core.Tests/
+    Builders/
+    Validation/
+    ContentHandlers/
   HttpPipeline.Schema.Tests/
+    Json/
+    Xml/
   HttpPipeline.Binding.Tests/
+    JsonBinding/
+    XmlBinding/
   HttpPipeline.Extensions.Tests/
+    DI/
+    Helpers/
 Directory.Build.props
 Directory.Packages.props
 HttpPipeline.slnx
